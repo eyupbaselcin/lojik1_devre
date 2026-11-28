@@ -1,0 +1,1 @@
+# lojik1_devre
