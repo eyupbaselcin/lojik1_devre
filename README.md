@@ -1,1 +1,1 @@
-# lojik1_devre
+eyup_b.lojik1
